@@ -1,12 +1,19 @@
+import { useEffect, useState } from 'react';
+
 import { Avatar } from '@components/avatar/avatar.jsx';
 import { ChatsList } from '@components/chats-list/index.jsx';
 
-import { chats } from '../../data/chats.js';
 import logoutImage from '../../images/logout.svg';
 
 import styles from './list.module.css';
 
 export const ListPage = () => {
+  const [chats, setChats] = useState([]);
+
+  useEffect(() => {
+    getChats().then(setChats);
+  }, []);
+
   return (
     <div className={styles.container}>
       <div className={styles.list}>
