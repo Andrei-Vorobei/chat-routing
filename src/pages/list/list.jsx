@@ -17,8 +17,8 @@ export const ListPage = () => {
           </div>
         </div>
         <ChatsList chats={chats} />
-        {/* Здесь должен быть ваш код */}
       </div>
+       {/* Здесь должен быть ваш код */}
     </div>
   );
 };

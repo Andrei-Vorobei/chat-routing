@@ -4,12 +4,11 @@ import { Input } from '@components/input/input.jsx';
 import { Message } from '@components/message/message.jsx';
 import { timeDifference } from '@services/utils.js';
 
+import { chats } from '../../data/chats.js';
 import closeImage from '../../images/close.svg';
 import sendIcon from '../../images/send.svg';
 
 import styles from './chat.module.css';
-
-const chats = 'data/chats.json';
 
 export const ChatPage = () => {
   const selectedChat = chats[0];
