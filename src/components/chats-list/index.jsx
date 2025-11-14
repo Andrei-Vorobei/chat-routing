@@ -25,7 +25,7 @@ export const ChatsList = ({ chats }) => {
   const normalizedData = React.useMemo(() => normalizeData(chats), [chats]);
   return (
     <ul>
-      {normalizedData.map(({ recipientName, timestamp, lastMessage }, index) => (
+      {normalizedData.map(({ id, recipientName, timestamp, lastMessage }, index) => (
         <li key={index}>
           <div className={styles.chat}>
             <Avatar name={recipientName} />

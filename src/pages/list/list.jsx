@@ -14,6 +14,12 @@ export const ListPage = () => {
     getChats().then(setChats);
   }, []);
 
+  const [searchValue, setSearchValue] = useState('');
+
+  const onChange = (e) => {
+    setSearchValue(e.target.value);
+  };
+
   return (
     <div className={styles.container}>
       <div className={styles.list}>

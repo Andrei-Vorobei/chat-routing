@@ -42,5 +42,12 @@
 }
 
 .activeChat {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: var(--container-padding);
+  color: white;
+  text-decoration: none;
   background-color: #292929;
 }
