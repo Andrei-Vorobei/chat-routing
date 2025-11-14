@@ -1,5 +1,6 @@
 import { useState } from 'react';
 
+import { Button } from '@components/button/button.jsx';
 import { Input } from '@components/input/input.jsx';
 import { PasswordInput } from '@components/password-input/password-input.jsx';
 
@@ -23,8 +24,9 @@ export function LoginPage() {
           name="password"
           onChange={onChange}
         />
-        {/* Добавляем ссылку на список чатов */}
-        <div>Войти</div>
+        <Button primary={true} onClick={() => {}}>
+          Войти
+        </Button>
       </form>
     </div>
   );
