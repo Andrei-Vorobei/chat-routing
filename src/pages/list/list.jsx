@@ -1,8 +1,8 @@
 import { Avatar } from '@components/avatar/avatar.jsx';
 import { ChatsList } from '@components/chats-list/index.jsx';
 
+import { chats } from '../../data/chats.js';
 import logoutImage from '../../images/logout.svg';
-const chats = 'data/chats.json';
 
 import styles from './list.module.css';
 
