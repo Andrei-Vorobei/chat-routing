@@ -1,3 +1,5 @@
+import { Link } from 'react-router-dom';
+
 import pageNotFound from '../../images/404.svg';
 
 import styles from './not-found.module.css';
@@ -8,7 +10,9 @@ export const NotFoundPage = () => {
       <div className={styles.content}>
         <img alt="page not found" src={pageNotFound} />
         <br />
-        <div className={styles.link}>Перейти в список чатов</div>
+        <Link to="/list" className={styles.link}>
+          Перейти в список чатов
+        </Link>
       </div>
     </div>
   );

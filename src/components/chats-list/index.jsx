@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link, NavLink } from 'react-router-dom';
 
 import { Avatar } from '@components/avatar/avatar.jsx';
 import { getTimeFromTimestamp } from '@services/utils.js';
@@ -27,7 +28,10 @@ export const ChatsList = ({ chats }) => {
     <ul>
       {normalizedData.map(({ id, recipientName, timestamp, lastMessage }, index) => (
         <li key={index}>
-          <div className={styles.chat}>
+          <NavLink
+            to={`/list/${id}`}
+            className={({ isActive }) => (isActive ? styles.activeChat : styles.chat)}
+          >
             <Avatar name={recipientName} />
             <div className={styles.chatContent}>
               <div className={styles.info}>
@@ -38,7 +42,7 @@ export const ChatsList = ({ chats }) => {
                 <span>{lastMessage.text}</span>
               </div>
             </div>
-          </div>
+          </NavLink>
         </li>
       ))}
     </ul>

@@ -1,6 +1,6 @@
 /** @type {import("prettier").Config} */
 const config = {
-  endOfLine: 'lf',
+  endOfLine: 'crlf',
   jsxSingleQuote: false,
   semi: true,
   singleQuote: true,

@@ -8,10 +8,16 @@ import { chats } from '../../data/chats.js';
 import closeImage from '../../images/close.svg';
 import sendIcon from '../../images/send.svg';
 
+import { useParams } from 'react-router-dom';
+
 import styles from './chat.module.css';
 
 export const ChatPage = () => {
-  const selectedChat = chats[0];
+  const { chatId } = useParams();
+
+  const selectedChat = useMemo(() => {
+    return chats.find((chat) => chat.id.toString() === chatId?.toString());
+  }, [chatId]);
 
   const lastSeenText = useMemo(
     () =>
